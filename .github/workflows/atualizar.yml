@@ -1,1 +1,50 @@
-
+name: Atualizar playlist
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: playlist-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Sincronizar antes de gerar
+        run: git pull --ff-only origin "${{ github.event.repository.default_branch }}"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Instalar dependências
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Testar regras
+        run: python -m unittest discover -s tests -v
+      - name: Coletar e verificar vídeo
+        run: python gerar_m3u.py --workers 6
+      - name: Salvar lista e histórico
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Atualiza playlist, catálogo e estado'
+          git push origin HEAD:"${{ github.event.repository.default_branch }}"
+      - name: Disponibilizar relatório mesmo em erro
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lista-e-relatorio
+          path: data/
+          retention-days: 7
