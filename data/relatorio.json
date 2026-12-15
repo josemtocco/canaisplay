@@ -1,0 +1,124 @@
+{
+  "started": "2026-12-15T15:55:04.051792+00:00",
+  "complete": false,
+  "listing_pages": 3,
+  "errors": [],
+  "sitemap_items": 13451,
+  "discovered": 6,
+  "finished": "2026-12-15T15:55:36.645906+00:00",
+  "tested": 6,
+  "active": 0,
+  "inactive": 1,
+  "unknown": 5,
+  "drm": 0,
+  "maintained": 0,
+  "removed": 0,
+  "observations": [
+    {
+      "page": "https://canaisplayfm.shop/assistir-a-fazenda-2024-ao-vivo-em-hd-online",
+      "name": "Página não encontrada",
+      "categories": [],
+      "logo": "",
+      "status": "inactive",
+      "reason": "Página não encontrada (soft 404)",
+      "candidates": []
+    },
+    {
+      "page": "https://canaisplayfm.shop/assistir-adult-swim-ao-vivo-em-hd-online",
+      "name": "Assistir Adult Swim ao Vivo em HD Online",
+      "categories": [],
+      "logo": "",
+      "status": "unknown",
+      "reason": "https://livestream.pics/live/secure/jDQFZci_HF2Q6NrY5gmHS8oQ7au9uGQDmkaZwWmx7_I/1797371711/3c1f8c0bc0a6adf3/adultswim/index.m3u8: Invalid data found when processing input\n; https://livestream.pics/live/secure/jDQFZci_HF2Q6NrY5gmHS8oQ7au9uGQDmkaZwWmx7_I/1797371711/3c1f8c0bc0a6adf3/adultswim/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n",
+      "candidates": [
+        {
+          "url": "https://livestream.pics/live/secure/jDQFZci_HF2Q6NrY5gmHS8oQ7au9uGQDmkaZwWmx7_I/1797371711/3c1f8c0bc0a6adf3/adultswim/index.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/jDQFZci_HF2Q6NrY5gmHS8oQ7au9uGQDmkaZwWmx7_I/1797371711/3c1f8c0bc0a6adf3/adultswim/index.m3u8: Invalid data found when processing input\n"
+        },
+        {
+          "url": "https://livestream.pics/live/secure/jDQFZci_HF2Q6NrY5gmHS8oQ7au9uGQDmkaZwWmx7_I/1797371711/3c1f8c0bc0a6adf3/adultswim/tracks-v1a1/mono.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/jDQFZci_HF2Q6NrY5gmHS8oQ7au9uGQDmkaZwWmx7_I/1797371711/3c1f8c0bc0a6adf3/adultswim/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n"
+        }
+      ]
+    },
+    {
+      "page": "https://canaisplayfm.shop/assistir-ae-ao-vivo-em-hd-online",
+      "name": "Assistir A&E ao vivo em HD Online",
+      "categories": [],
+      "logo": "",
+      "status": "unknown",
+      "reason": "Nenhum link de mídia encontrado",
+      "candidates": []
+    },
+    {
+      "page": "https://canaisplayfm.shop/assistir-amc-ao-vivo-em-hd-online",
+      "name": "Assistir AMC ao vivo em HD Online",
+      "categories": [],
+      "logo": "",
+      "status": "unknown",
+      "reason": "https://livestream.pics/live/secure/LOeFHoDyu37C0gQ_oUloMhZrdWKtwnBbMREmvwJAOqk/1797371712/1c8c9b7913f9acd5/amc/index.m3u8: Invalid data found when processing input\n; https://livestream.pics/live/secure/LOeFHoDyu37C0gQ_oUloMhZrdWKtwnBbMREmvwJAOqk/1797371712/1c8c9b7913f9acd5/amc/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n",
+      "candidates": [
+        {
+          "url": "https://livestream.pics/live/secure/LOeFHoDyu37C0gQ_oUloMhZrdWKtwnBbMREmvwJAOqk/1797371712/1c8c9b7913f9acd5/amc/index.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/LOeFHoDyu37C0gQ_oUloMhZrdWKtwnBbMREmvwJAOqk/1797371712/1c8c9b7913f9acd5/amc/index.m3u8: Invalid data found when processing input\n"
+        },
+        {
+          "url": "https://livestream.pics/live/secure/LOeFHoDyu37C0gQ_oUloMhZrdWKtwnBbMREmvwJAOqk/1797371712/1c8c9b7913f9acd5/amc/tracks-v1a1/mono.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/LOeFHoDyu37C0gQ_oUloMhZrdWKtwnBbMREmvwJAOqk/1797371712/1c8c9b7913f9acd5/amc/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n"
+        }
+      ]
+    },
+    {
+      "page": "https://canaisplayfm.shop/assistir-arte1-ao-vivo-em-hd-online",
+      "name": "Assistir Arte1 ao vivo em HD Online",
+      "categories": [],
+      "logo": "",
+      "status": "unknown",
+      "reason": "https://livestream.pics/live/secure/XCuJhZfWhH32HZJ4qw3p6mKi2ix-wy7_dGnwcweyraE/1797371724/2f34351803e8477d/arte1/index.m3u8: Invalid data found when processing input\n; https://livestream.pics/live/secure/XCuJhZfWhH32HZJ4qw3p6mKi2ix-wy7_dGnwcweyraE/1797371724/2f34351803e8477d/arte1/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n",
+      "candidates": [
+        {
+          "url": "https://livestream.pics/live/secure/XCuJhZfWhH32HZJ4qw3p6mKi2ix-wy7_dGnwcweyraE/1797371724/2f34351803e8477d/arte1/index.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/XCuJhZfWhH32HZJ4qw3p6mKi2ix-wy7_dGnwcweyraE/1797371724/2f34351803e8477d/arte1/index.m3u8: Invalid data found when processing input\n"
+        },
+        {
+          "url": "https://livestream.pics/live/secure/XCuJhZfWhH32HZJ4qw3p6mKi2ix-wy7_dGnwcweyraE/1797371724/2f34351803e8477d/arte1/tracks-v1a1/mono.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/XCuJhZfWhH32HZJ4qw3p6mKi2ix-wy7_dGnwcweyraE/1797371724/2f34351803e8477d/arte1/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n"
+        }
+      ]
+    },
+    {
+      "page": "https://canaisplayfm.shop/assistir-animal-planet-ao-vivo-em-hd-online",
+      "name": "Assistir Animal Planet ao vivo em HD Online",
+      "categories": [],
+      "logo": "",
+      "status": "unknown",
+      "reason": "https://livestream.pics/live/secure/tjfr7DBuOyDiswyAjWlQ5mKfb-5bVutkjwIaApBsB8w/1797371726/273d7a793c606dee/animalplanet/index.m3u8: Invalid data found when processing input\n; https://livestream.pics/live/secure/tjfr7DBuOyDiswyAjWlQ5mKfb-5bVutkjwIaApBsB8w/1797371726/273d7a793c606dee/animalplanet/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n",
+      "candidates": [
+        {
+          "url": "https://livestream.pics/live/secure/tjfr7DBuOyDiswyAjWlQ5mKfb-5bVutkjwIaApBsB8w/1797371726/273d7a793c606dee/animalplanet/index.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/tjfr7DBuOyDiswyAjWlQ5mKfb-5bVutkjwIaApBsB8w/1797371726/273d7a793c606dee/animalplanet/index.m3u8: Invalid data found when processing input\n"
+        },
+        {
+          "url": "https://livestream.pics/live/secure/tjfr7DBuOyDiswyAjWlQ5mKfb-5bVutkjwIaApBsB8w/1797371726/273d7a793c606dee/animalplanet/tracks-v1a1/mono.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/tjfr7DBuOyDiswyAjWlQ5mKfb-5bVutkjwIaApBsB8w/1797371726/273d7a793c606dee/animalplanet/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "complete": false,
+  "tested": 6,
+  "observations": [
+    {
+      "page": "https://canaisplayfm.shop/assistir-sportv-ao-vivo-hd-online-gratis-24-horas",
+      "name": "Assistir Sportv ao vivo HD online grátis 24 horas",
+      "categories": [],
+      "logo": "",
+      "status": "drm",
+      "reason": "Conteúdo protegido: excluído, sem descriptografia",
+      "candidates": [
+        {
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+          "referer": "",
+          "status": "drm",
+          "reason": "Conteúdo protegido: excluído, sem descriptografia"
+        }
+      ]
+    },
+    {
+      "page": "https://canaisplayfm.shop/assistir-multishow-ao-vivo-hd-24-horas-gratis-online",
+      "name": "Assistir Multishow ao vivo HD 24 horas grátis online",
+      "categories": [],
+      "logo": "",
+      "status": "drm",
+      "reason": "Conteúdo protegido: excluído, sem descriptografia",
+      "candidates": [
+        {
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/x7aaupxajb/out/v1/49d602c6294147a18d798ce6abbb6957/cenc.mpd",
+          "referer": "",
+          "status": "drm",
+          "reason": "Conteúdo protegido: excluído, sem descriptografia"
+        }
+      ]
+    },
+    {
+      "page": "https://canaisplayfm.shop/assistir-cancao-nova-ao-vivo-em-hd-online",
+      "name": "Assistir Canção Nova ao Vivo em HD Online",
+      "categories": [],
+      "logo": "",
+      "status": "unknown",
+      "reason": "Nenhum link de mídia encontrado",
+      "candidates": []
+    },
+    {
+      "page": "https://canaisplayfm.shop/assistir-tv-brasil-ao-vivo-em-hd-online",
+      "name": "Página não encontrada",
+      "categories": [],
+      "logo": "",
+      "status": "inactive",
+      "reason": "Página não encontrada (soft 404)",
+      "candidates": []
+    },
+    {
+      "page": "https://canaisplayfm.shop/assistir-band-ao-vivo-em-hd-online",
+      "name": "Assistir Band ao Vivo em HD Online",
+      "categories": [],
+      "logo": "",
+      "status": "unknown",
+      "reason": "https://livestream.pics/live/secure/0RWf8t4bexoA-DPhdDom5Pt5UoGvi_cBa_u3gM5SvSA/1797371754/c8aec2de208b4c87/band/index.m3u8: Invalid data found when processing input\n; https://livestream.pics/live/secure/0RWf8t4bexoA-DPhdDom5Pt5UoGvi_cBa_u3gM5SvSA/1797371754/c8aec2de208b4c87/band/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n",
+      "candidates": [
+        {
+          "url": "https://livestream.pics/live/secure/0RWf8t4bexoA-DPhdDom5Pt5UoGvi_cBa_u3gM5SvSA/1797371754/c8aec2de208b4c87/band/index.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/0RWf8t4bexoA-DPhdDom5Pt5UoGvi_cBa_u3gM5SvSA/1797371754/c8aec2de208b4c87/band/index.m3u8: Invalid data found when processing input\n"
+        },
+        {
+          "url": "https://livestream.pics/live/secure/0RWf8t4bexoA-DPhdDom5Pt5UoGvi_cBa_u3gM5SvSA/1797371754/c8aec2de208b4c87/band/tracks-v1a1/mono.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/0RWf8t4bexoA-DPhdDom5Pt5UoGvi_cBa_u3gM5SvSA/1797371754/c8aec2de208b4c87/band/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n"
+        }
+      ]
+    },
+    {
+      "page": "https://canaisplayfm.shop/assistir-globo-ao-vivo-tv-globo-online-24-horas-hd",
+      "name": "Assistir Globo ao vivo - TV Globo online 24 horas HD",
+      "categories": [],
+      "logo": "",
+      "status": "unknown",
+      "reason": "https://livestream.pics/live/secure/D62M6AZgUjtjBIsqgnApGLgbIC34xb8UIV8zHozM64Y/1797371755/ccf8815b230ec6fb/globosp/index.m3u8: Invalid data found when processing input\n; https://livestream.pics/live/secure/D62M6AZgUjtjBIsqgnApGLgbIC34xb8UIV8zHozM64Y/1797371755/ccf8815b230ec6fb/globosp/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n; https://livestream.pics/live/secure/fZ_CQ1Vds1JmuOoFhQi4lNU6NmmItMhzaPTaqBRLMaU/1797371765/e5d09a877244c12c/globorj/index.m3u8: Invalid data found ",
+      "candidates": [
+        {
+          "url": "https://livestream.pics/live/secure/D62M6AZgUjtjBIsqgnApGLgbIC34xb8UIV8zHozM64Y/1797371755/ccf8815b230ec6fb/globosp/index.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/D62M6AZgUjtjBIsqgnApGLgbIC34xb8UIV8zHozM64Y/1797371755/ccf8815b230ec6fb/globosp/index.m3u8: Invalid data found when processing input\n"
+        },
+        {
+          "url": "https://livestream.pics/live/secure/D62M6AZgUjtjBIsqgnApGLgbIC34xb8UIV8zHozM64Y/1797371755/ccf8815b230ec6fb/globosp/tracks-v1a1/mono.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/D62M6AZgUjtjBIsqgnApGLgbIC34xb8UIV8zHozM64Y/1797371755/ccf8815b230ec6fb/globosp/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n"
+        },
+        {
+          "url": "https://livestream.pics/live/secure/fZ_CQ1Vds1JmuOoFhQi4lNU6NmmItMhzaPTaqBRLMaU/1797371765/e5d09a877244c12c/globorj/index.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/fZ_CQ1Vds1JmuOoFhQi4lNU6NmmItMhzaPTaqBRLMaU/1797371765/e5d09a877244c12c/globorj/index.m3u8: Invalid data found when processing input\n"
+        },
+        {
+          "url": "https://livestream.pics/live/secure/fZ_CQ1Vds1JmuOoFhQi4lNU6NmmItMhzaPTaqBRLMaU/1797371765/e5d09a877244c12c/globorj/tracks-v1a1/mono.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/fZ_CQ1Vds1JmuOoFhQi4lNU6NmmItMhzaPTaqBRLMaU/1797371765/e5d09a877244c12c/globorj/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n"
+        },
+        {
+          "url": "https://livestream.pics/live/secure/zdcmxyAUf_gGDGt9zicRsfSWhNVWqaKPnNxrjqxyUXg/1797371775/a19e8599f83eb55d/globors/index.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/zdcmxyAUf_gGDGt9zicRsfSWhNVWqaKPnNxrjqxyUXg/1797371775/a19e8599f83eb55d/globors/index.m3u8: Invalid data found when processing input\n"
+        },
+        {
+          "url": "https://livestream.pics/live/secure/zdcmxyAUf_gGDGt9zicRsfSWhNVWqaKPnNxrjqxyUXg/1797371775/a19e8599f83eb55d/globors/tracks-v1a1/mono.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/zdcmxyAUf_gGDGt9zicRsfSWhNVWqaKPnNxrjqxyUXg/1797371775/a19e8599f83eb55d/globors/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n"
+        },
+        {
+          "url": "https://livestream.pics/live/secure/5GCOzxaqFa5EVY3jrIeqXFWD42pWeSFtdeWVKRoIzM8/1797371785/908da47c604dead1/globomg/index.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/5GCOzxaqFa5EVY3jrIeqXFWD42pWeSFtdeWVKRoIzM8/1797371785/908da47c604dead1/globomg/index.m3u8: Invalid data found when processing input\n"
+        },
+        {
+          "url": "https://livestream.pics/live/secure/5GCOzxaqFa5EVY3jrIeqXFWD42pWeSFtdeWVKRoIzM8/1797371785/908da47c604dead1/globomg/tracks-v1a1/mono.m3u8",
+          "referer": "https://temperosdatia.site/",
+          "status": "unknown",
+          "reason": "https://livestream.pics/live/secure/5GCOzxaqFa5EVY3jrIeqXFWD42pWeSFtdeWVKRoIzM8/1797371785/908da47c604dead1/globomg/tracks-v1a1/mono.m3u8: Invalid data found when processing input\n"
+        }
+      ]
+    }
+  ],
+  "finished": "2026-12-15T15:56:42.948400+00:00"
+}
