@@ -1,0 +1,18 @@
+test_absence_six_complete (test_regras.Rules.test_absence_six_complete) ... ok
+test_add_new (test_regras.Rules.test_add_new) ... ok
+test_drm_detection (test_regras.Rules.test_drm_detection) ... ok
+test_drm_suppression_and_recovery (test_regras.Rules.test_drm_suppression_and_recovery) ... ok
+test_dynamic_button (test_regras.Rules.test_dynamic_button) ... ok
+test_names_groups_and_utf8 (test_regras.Rules.test_names_groups_and_utf8) ... ok
+test_pagination_and_categories (test_regras.Rules.test_pagination_and_categories) ... ok
+test_partial_never_counts (test_regras.Rules.test_partial_never_counts) ... ok
+test_preserve_url_on_error (test_regras.Rules.test_preserve_url_on_error) ... ok
+test_sitemap_domain_normalization (test_regras.Rules.test_sitemap_domain_normalization) ... ok
+test_six_failures_only (test_regras.Rules.test_six_failures_only) ... ok
+test_success_resets (test_regras.Rules.test_success_resets) ... ok
+test_unknown_never_counts (test_regras.Rules.test_unknown_never_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.004s
+
+OK
