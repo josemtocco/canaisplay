@@ -1,2 +1,17 @@
 #EXTM3U
 #EXTENC:UTF-8
+#EXTINF:-1 tvg-id="e2ad1a40838275567a7d" tvg-name="Assistir Band News ao Vivo em HD Online" tvg-logo="" group-title="Sem categoria na fonte",Assistir Band News ao Vivo em HD Online
+#EXTGRP:Sem categoria na fonte
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; PlaylistPublica/1.0)
+#EXTVLCOPT:http-referrer=https://queijoquente.click/
+https://hqf6tcxuhk.singularcdn.net.br/live/0194f580-44cc-7dca-a222-739a761969e1/s1/playlist-480p.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjgxZTU4ZGE4LWExYzQtNGM2YS05NzFmLWI4YzhhOGU5NzE0MSIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5NzQxMTIzMSwibmJmIjoxNzk3NDExMjMxLCJleHAiOjE4MDAwMDMyMzEsInVyaV9zdWIiOiIvMDE5NGY1ODAtNDRjYy03ZGNhLWEyMjItNzM5YTc2MTk2OWUxLyIsInVpZCI6IjgxZTU4ZGE4LWExYzQtNGM2YS05NzFmLWI4YzhhOGU5NzE0MSIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.Uirfec_hU9fUAPHrYzsgSRuAHMu3PUTyJrazDPJS0RU&uid=81e58da8-a1c4-4c6a-971f-b8c8a8e97141
+#EXTINF:-1 tvg-id="53db86bfbc263939ea68" tvg-name="Assistir Record News ao vivo em HD Online" tvg-logo="" group-title="Sem categoria na fonte",Assistir Record News ao vivo em HD Online
+#EXTGRP:Sem categoria na fonte
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; PlaylistPublica/1.0)
+#EXTVLCOPT:http-referrer=
+https://rnw-rn-soultv.otteravision.com/rnw/rn/rnw_rn.m3u8
+#EXTINF:-1 tvg-id="f72d84e86692dcd21411" tvg-name="Assistir SBT ao vivo em HD Online" tvg-logo="" group-title="Sem categoria na fonte",Assistir SBT ao vivo em HD Online
+#EXTGRP:Sem categoria na fonte
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (compatible; PlaylistPublica/1.0)
+#EXTVLCOPT:http-referrer=
+https://d1jvs4svzaqp8n.cloudfront.net/channel_180.m3u8
