@@ -8,28 +8,28 @@
     "reason": "8 frames de vídeo decodificados pelo FFmpeg",
     "candidates": [
       {
-        "url": "https://livestream.pics/live/secure/YtKfaRXDBX-DroAeV11wCOO1SenbEDqJk9tzaRjyYG0/1798201137/c9af57de3d13aedb/bandsports/index.m3u8",
+        "url": "https://livestream.pics/live/secure/4Gpt8poJ-2traJAdTBGuYHaPDl2a52MgZMUmS1NnkUU/1798229332/8b4be9aa4521fbe6/bandsports/index.m3u8",
         "referer": "https://temperosdatia.site/",
         "status": "unknown",
-        "reason": "56499f945ec0] Error opening input: Invalid data found when processing input\nError opening input file https://livestream.pics/live/secure/YtKfaRXDBX-DroAeV11wCOO1SenbEDqJk9tzaRjyYG0/1798201137/c9af57de3d13aedb/bandsports/index.m3u8.\nError opening input files: Invalid data found when processing input\n"
+        "reason": "55fabaf3aec0] Error opening input: Invalid data found when processing input\nError opening input file https://livestream.pics/live/secure/4Gpt8poJ-2traJAdTBGuYHaPDl2a52MgZMUmS1NnkUU/1798229332/8b4be9aa4521fbe6/bandsports/index.m3u8.\nError opening input files: Invalid data found when processing input\n"
       },
       {
-        "url": "https://livestream.pics/live/secure/YtKfaRXDBX-DroAeV11wCOO1SenbEDqJk9tzaRjyYG0/1798201137/c9af57de3d13aedb/bandsports/tracks-v1a1/mono.m3u8",
+        "url": "https://livestream.pics/live/secure/4Gpt8poJ-2traJAdTBGuYHaPDl2a52MgZMUmS1NnkUU/1798229332/8b4be9aa4521fbe6/bandsports/tracks-v1a1/mono.m3u8",
         "referer": "https://temperosdatia.site/",
         "status": "unknown",
-        "reason": "0] Error opening input: Invalid data found when processing input\nError opening input file https://livestream.pics/live/secure/YtKfaRXDBX-DroAeV11wCOO1SenbEDqJk9tzaRjyYG0/1798201137/c9af57de3d13aedb/bandsports/tracks-v1a1/mono.m3u8.\nError opening input files: Invalid data found when processing input\n"
+        "reason": "0] Error opening input: Invalid data found when processing input\nError opening input file https://livestream.pics/live/secure/4Gpt8poJ-2traJAdTBGuYHaPDl2a52MgZMUmS1NnkUU/1798229332/8b4be9aa4521fbe6/bandsports/tracks-v1a1/mono.m3u8.\nError opening input files: Invalid data found when processing input\n"
       },
       {
-        "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0194f580-44cc-7dca-a222-739a761969e1/s1/playlist-480p.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjgxZTU4ZGE4LWExYzQtNGM2YS05NzFmLWI4YzhhOGU5NzE0MSIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODE3OTU0NywibmJmIjoxNzk4MTc5NTQ3LCJleHAiOjE4MDA3NzE1NDcsInVyaV9zdWIiOiIvMDE5NGY1ODAtNDRjYy03ZGNhLWEyMjItNzM5YTc2MTk2OWUxLyIsInVpZCI6IjgxZTU4ZGE4LWExYzQtNGM2YS05NzFmLWI4YzhhOGU5NzE0MSIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.s62MNwssr7QxuckqquC1XP6YhZVxGkUsjwgPtl0Ylzs&uid=81e58da8-a1c4-4c6a-971f-b8c8a8e97141",
+        "url": "https://hqf6tcxuhk.singularcdn.net.br/live/0194f580-44cc-7dca-a222-739a761969e1/s1/playlist-480p.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjgxZTU4ZGE4LWExYzQtNGM2YS05NzFmLWI4YzhhOGU5NzE0MSIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODIwNzcwNywibmJmIjoxNzk4MjA3NzA3LCJleHAiOjE4MDA3OTk3MDcsInVyaV9zdWIiOiIvMDE5NGY1ODAtNDRjYy03ZGNhLWEyMjItNzM5YTc2MTk2OWUxLyIsInVpZCI6IjgxZTU4ZGE4LWExYzQtNGM2YS05NzFmLWI4YzhhOGU5NzE0MSIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.qR_zaQBbo9Wb-XIRzgH6eRX-LccJbvezVIyuzY-teIQ&uid=81e58da8-a1c4-4c6a-971f-b8c8a8e97141",
         "referer": "https://queijoquente.click/",
         "status": "active",
         "reason": "8 frames de vídeo decodificados pelo FFmpeg"
       }
     ],
-    "stream": "https://hqf6tcxuhk.singularcdn.net.br/live/0194f580-44cc-7dca-a222-739a761969e1/s1/playlist-480p.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjgxZTU4ZGE4LWExYzQtNGM2YS05NzFmLWI4YzhhOGU5NzE0MSIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODE3OTU0NywibmJmIjoxNzk4MTc5NTQ3LCJleHAiOjE4MDA3NzE1NDcsInVyaV9zdWIiOiIvMDE5NGY1ODAtNDRjYy03ZGNhLWEyMjItNzM5YTc2MTk2OWUxLyIsInVpZCI6IjgxZTU4ZGE4LWExYzQtNGM2YS05NzFmLWI4YzhhOGU5NzE0MSIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.s62MNwssr7QxuckqquC1XP6YhZVxGkUsjwgPtl0Ylzs&uid=81e58da8-a1c4-4c6a-971f-b8c8a8e97141",
+    "stream": "https://hqf6tcxuhk.singularcdn.net.br/live/0194f580-44cc-7dca-a222-739a761969e1/s1/playlist-480p.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjgxZTU4ZGE4LWExYzQtNGM2YS05NzFmLWI4YzhhOGU5NzE0MSIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODIwNzcwNywibmJmIjoxNzk4MjA3NzA3LCJleHAiOjE4MDA3OTk3MDcsInVyaV9zdWIiOiIvMDE5NGY1ODAtNDRjYy03ZGNhLWEyMjItNzM5YTc2MTk2OWUxLyIsInVpZCI6IjgxZTU4ZGE4LWExYzQtNGM2YS05NzFmLWI4YzhhOGU5NzE0MSIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.qR_zaQBbo9Wb-XIRzgH6eRX-LccJbvezVIyuzY-teIQ&uid=81e58da8-a1c4-4c6a-971f-b8c8a8e97141",
     "referer": "https://queijoquente.click/",
     "failures": 0,
-    "last_success": "2026-12-25T07:33:21.414405+00:00",
+    "last_success": "2026-12-25T15:35:17.136678+00:00",
     "suppressed_drm": false,
     "last_check": "2026-12-16T21:03:30.549255+00:00",
     "last_status": "unknown"
@@ -52,7 +52,7 @@
     "stream": "https://d1jvs4svzaqp8n.cloudfront.net/channel_180.m3u8",
     "referer": "",
     "failures": 0,
-    "last_success": "2026-12-25T07:33:21.414405+00:00",
+    "last_success": "2026-12-25T15:35:17.136678+00:00",
     "suppressed_drm": false,
     "last_check": "2026-12-16T21:03:30.549255+00:00",
     "last_status": "unknown"
@@ -66,22 +66,22 @@
     "reason": "8 frames de vídeo decodificados pelo FFmpeg",
     "candidates": [
       {
-        "url": "https://livestream.pics/live/secure/rVgqYGoa7kHHZjP36P6rUn55JdQBUPOKCBKIAklkqVU/1798201291/6ec767cee98f93f3/record/index.m3u8",
+        "url": "https://livestream.pics/live/secure/ab8x7iSf7-0X5N7OY_6i4C_nt_0W2Va0hRWD06Y6L1o/1798229515/0be3505516a9f5cf/record/index.m3u8",
         "referer": "https://temperosdatia.site/",
         "status": "unknown",
-        "reason": "@ 0x55a396da8ec0] Error opening input: Invalid data found when processing input\nError opening input file https://livestream.pics/live/secure/rVgqYGoa7kHHZjP36P6rUn55JdQBUPOKCBKIAklkqVU/1798201291/6ec767cee98f93f3/record/index.m3u8.\nError opening input files: Invalid data found when processing input\n"
+        "reason": "@ 0x55a5aaed7ec0] Error opening input: Invalid data found when processing input\nError opening input file https://livestream.pics/live/secure/ab8x7iSf7-0X5N7OY_6i4C_nt_0W2Va0hRWD06Y6L1o/1798229515/0be3505516a9f5cf/record/index.m3u8.\nError opening input files: Invalid data found when processing input\n"
       },
       {
-        "url": "https://livestream.pics/live/secure/rVgqYGoa7kHHZjP36P6rUn55JdQBUPOKCBKIAklkqVU/1798201291/6ec767cee98f93f3/record/tracks-v1a1/mono.m3u8",
+        "url": "https://livestream.pics/live/secure/ab8x7iSf7-0X5N7OY_6i4C_nt_0W2Va0hRWD06Y6L1o/1798229515/0be3505516a9f5cf/record/tracks-v1a1/mono.m3u8",
         "referer": "https://temperosdatia.site/",
         "status": "unknown",
-        "reason": "6fec0] Error opening input: Invalid data found when processing input\nError opening input file https://livestream.pics/live/secure/rVgqYGoa7kHHZjP36P6rUn55JdQBUPOKCBKIAklkqVU/1798201291/6ec767cee98f93f3/record/tracks-v1a1/mono.m3u8.\nError opening input files: Invalid data found when processing input\n"
+        "reason": "a9ec0] Error opening input: Invalid data found when processing input\nError opening input file https://livestream.pics/live/secure/ab8x7iSf7-0X5N7OY_6i4C_nt_0W2Va0hRWD06Y6L1o/1798229515/0be3505516a9f5cf/record/tracks-v1a1/mono.m3u8.\nError opening input files: Invalid data found when processing input\n"
       },
       {
         "url": "https://queijoquente.click/m3u8/?url=https://rnw-rn-soultv.otteravision.com/rnw/rn/rnw_rn.m3u8",
         "referer": "https://rdcanais.cc/",
         "status": "unknown",
-        "reason": "[in#0 @ 0x55ad56b04ec0] Error opening input: Invalid data found when processing input\nError opening input file https://queijoquente.click/m3u8/?url=https://rnw-rn-soultv.otteravision.com/rnw/rn/rnw_rn.m3u8.\nError opening input files: Invalid data found when processing input\n"
+        "reason": "[in#0 @ 0x55cda8b97ec0] Error opening input: Invalid data found when processing input\nError opening input file https://queijoquente.click/m3u8/?url=https://rnw-rn-soultv.otteravision.com/rnw/rn/rnw_rn.m3u8.\nError opening input files: Invalid data found when processing input\n"
       },
       {
         "url": "https://rnw-rn-soultv.otteravision.com/rnw/rn/rnw_rn.m3u8",
@@ -93,7 +93,7 @@
     "stream": "https://rnw-rn-soultv.otteravision.com/rnw/rn/rnw_rn.m3u8",
     "referer": "",
     "failures": 0,
-    "last_success": "2026-12-25T07:33:21.414405+00:00",
+    "last_success": "2026-12-25T15:35:17.136678+00:00",
     "suppressed_drm": false,
     "last_check": "2026-12-16T21:03:30.549255+00:00",
     "last_status": "unknown"
